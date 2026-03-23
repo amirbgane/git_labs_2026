@@ -1,1 +1,1 @@
-File 3 content
+Content of file 3
